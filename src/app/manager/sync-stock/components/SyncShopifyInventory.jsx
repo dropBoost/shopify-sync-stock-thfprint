@@ -344,7 +344,7 @@ export default function SyncShopifyInventory() {
                                 <TableCell className="text-right">
                                   {row.soapQty ?? "-"}
                                 </TableCell>
-                                <TableCell className="max-w-[280px] text-sm text-muted-foreground">
+                                <TableCell className="max-w-70 text-sm text-muted-foreground">
                                   {row.error || "-"}
                                 </TableCell>
                               </TableRow>
